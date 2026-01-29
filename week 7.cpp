@@ -10,7 +10,7 @@ private:
     double salary;
 
 public:
-    //  constructor
+    // parameterized constructor
     Employee(string n, int a, int s, double sal) {
         name = n;
         age = a;
@@ -40,4 +40,5 @@ public:
         return salary;
     }
 };
+
 
